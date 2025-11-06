@@ -1,0 +1,264 @@
+Received POST data: Array
+(
+    [name] => Alamin
+    [username] => alu22f
+    [phone] => 0195045821111
+    [email] => tpfko@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 36.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\phpE945.tmp
+            [error] => 0
+            [size] => 98787
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Alamin Rahman Tuhin
+    [username] => alaminrahmantuhin
+    [phone] => 01941451805
+    [email] => alamin@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 34.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php8F08.tmp
+            [error] => 0
+            [size] => 90895
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Alamin Rahman Tuhin
+    [username] => alaminrahmantuhin
+    [phone] => 01941451805
+    [email] => alamin@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 36.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php2E4A.tmp
+            [error] => 0
+            [size] => 98787
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Alamin Rahman Tuhin
+    [username] => alaminrahmantuhin
+    [phone] => 01941451805
+    [email] => alamin@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 36.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php11C.tmp
+            [error] => 0
+            [size] => 98787
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => tuhin
+    [username] => tuhinljam
+    [phone] => 01731792418
+    [email] => t@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php56FA.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => tuhin
+    [username] => tuhinljam
+    [phone] => 01731792418
+    [email] => t@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php90C8.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => tuhin
+    [username] => tuhinljam
+    [phone] => 01731792418
+    [email] => t@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php61B5.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Alamin Rahman Tuhin
+    [username] => alaminrahmantuhin
+    [phone] => 01941451805
+    [email] => alamin@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\phpD23D.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Alamin RahmanTuhin
+    [username] => alaminrahmantuhin
+    [phone] => 01941451805
+    [email] => alamin@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php17A5.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Tuhin Alamin
+    [username] => tuhin
+    [phone] => 01950458291
+    [email] => t@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 38.jpg
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php3AA9.tmp
+            [error] => 0
+            [size] => 146904
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Ibrahim
+    [username] => irabim kholil
+    [phone] => 01950458393
+    [email] => i@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 37.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php3FF1.tmp
+            [error] => 0
+            [size] => 82232
+        )
+
+)
+
+Received POST data: Array
+(
+    [name] => Ibrahim
+    [username] => irabimkholil
+    [phone] => 01950458393
+    [email] => i@gmail.com
+    [password] => 123456
+)
+
+Received FILES data: Array
+(
+    [images] => Array
+        (
+            [name] => 37.png
+            [type] => application/octet-stream
+            [tmp_name] => C:\xampp\tmp\php67ED.tmp
+            [error] => 0
+            [size] => 82232
+        )
+
+)
+
